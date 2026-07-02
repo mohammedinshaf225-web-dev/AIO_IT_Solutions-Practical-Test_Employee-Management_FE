@@ -1,0 +1,41 @@
+.sidebar {
+  .background {
+    background-color: rgb(255, 255, 255);
+  }
+  .heading {
+    font-size: 23px;
+    font-family: "Times New Roman", Times, serif;
+    color: blue;
+  }
+}
+
+// Responsive navigation drawer for mobile and tablet views
+@media (max-width: 959px) {
+  .v-navigation-drawer {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    transform: none !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
+    
+    .v-navigation-drawer__content {
+      height: auto !important;
+    }
+    
+    .v-list {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      align-items: center;
+      margin-top: 0 !important;
+      padding: 0.5rem !important;
+      gap: 0.5rem;
+      
+      .v-list-item {
+        margin: 0 !important;
+      }
+    }
+  }
+}
+
